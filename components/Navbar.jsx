@@ -23,7 +23,7 @@ const Navbar = () => (
         METAVERSUS
       </h2>
       <a
-        href="https://github.com/sanidhyy/metaversus"
+        href="https://github.com/Dhanush00607"
         target="_blank"
         rel="noreferrer noopener"
         title="Source Code"
